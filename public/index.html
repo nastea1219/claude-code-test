@@ -1,40 +1,40 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ja">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Typing Game</title>
+  <title>タイピングゲーム</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <div class="container">
     <header>
-      <h1>Typing Game</h1>
-      <p class="subtitle">Test your typing speed and accuracy</p>
+      <h1>タイピングゲーム</h1>
+      <p class="subtitle">タイピングの速さと正確さをテストしよう</p>
     </header>
 
     <main>
       <!-- Settings Panel -->
       <div class="settings-panel" id="settings-panel">
         <div class="setting-group">
-          <label for="difficulty">Difficulty:</label>
+          <label for="difficulty">難易度:</label>
           <select id="difficulty">
-            <option value="easy">Easy</option>
-            <option value="medium" selected>Medium</option>
-            <option value="hard">Hard</option>
+            <option value="easy">かんたん</option>
+            <option value="medium" selected>ふつう</option>
+            <option value="hard">むずかしい</option>
           </select>
         </div>
 
         <div class="setting-group">
-          <label for="timer-mode">Timer:</label>
+          <label for="timer-mode">タイマー:</label>
           <select id="timer-mode">
-            <option value="countup" selected>Count Up</option>
-            <option value="countdown">Countdown (60s)</option>
+            <option value="countup" selected>カウントアップ</option>
+            <option value="countdown">カウントダウン (60秒)</option>
           </select>
         </div>
 
         <div class="setting-group">
-          <label for="word-count">Words:</label>
+          <label for="word-count">単語数:</label>
           <select id="word-count">
             <option value="5">5</option>
             <option value="10" selected>10</option>
@@ -47,7 +47,7 @@
       <!-- Game Stats -->
       <div class="stats-panel">
         <div class="stat">
-          <span class="stat-label">Time</span>
+          <span class="stat-label">タイム</span>
           <span class="stat-value" id="timer">00:00</span>
         </div>
         <div class="stat">
@@ -55,18 +55,18 @@
           <span class="stat-value" id="wpm">0</span>
         </div>
         <div class="stat">
-          <span class="stat-label">Accuracy</span>
+          <span class="stat-label">正確さ</span>
           <span class="stat-value" id="accuracy">0%</span>
         </div>
         <div class="stat">
-          <span class="stat-label">Progress</span>
+          <span class="stat-label">進捗</span>
           <span class="stat-value" id="progress">0/10</span>
         </div>
       </div>
 
       <!-- Word Display -->
       <div class="word-display" id="word-display">
-        <p class="instruction">Press "Start" to begin</p>
+        <p class="instruction">「スタート」を押して開始</p>
       </div>
 
       <!-- Input Area -->
@@ -74,7 +74,7 @@
         <input
           type="text"
           id="typing-input"
-          placeholder="Type here..."
+          placeholder="ここに入力..."
           autocomplete="off"
           autocapitalize="off"
           autocorrect="off"
@@ -85,17 +85,17 @@
 
       <!-- Control Buttons -->
       <div class="controls">
-        <button id="start-btn" class="btn btn-primary">Start</button>
-        <button id="reset-btn" class="btn btn-secondary" disabled>Reset</button>
-        <button id="skip-btn" class="btn btn-secondary" disabled>Skip Word</button>
+        <button id="start-btn" class="btn btn-primary">スタート</button>
+        <button id="reset-btn" class="btn btn-secondary" disabled>リセット</button>
+        <button id="skip-btn" class="btn btn-secondary" disabled>スキップ</button>
       </div>
 
       <!-- Results Panel (hidden until game ends) -->
       <div class="results-panel hidden" id="results-panel">
-        <h2>Game Complete!</h2>
+        <h2>ゲーム終了！</h2>
         <div class="results-grid">
           <div class="result-item">
-            <span class="result-label">Final Score</span>
+            <span class="result-label">最終スコア</span>
             <span class="result-value" id="final-score">0</span>
           </div>
           <div class="result-item">
@@ -103,20 +103,20 @@
             <span class="result-value" id="final-wpm">0</span>
           </div>
           <div class="result-item">
-            <span class="result-label">Accuracy</span>
+            <span class="result-label">正確さ</span>
             <span class="result-value" id="final-accuracy">0%</span>
           </div>
           <div class="result-item">
-            <span class="result-label">Time</span>
+            <span class="result-label">タイム</span>
             <span class="result-value" id="final-time">00:00</span>
           </div>
         </div>
-        <button id="play-again-btn" class="btn btn-primary">Play Again</button>
+        <button id="play-again-btn" class="btn btn-primary">もう一度プレイ</button>
       </div>
     </main>
 
     <footer>
-      <p>Type the displayed words as fast and accurately as you can!</p>
+      <p>表示された単語をできるだけ速く正確に入力しよう！</p>
     </footer>
   </div>
 

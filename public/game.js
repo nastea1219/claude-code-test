@@ -20,13 +20,13 @@ class BrowserGame {
     this.difficulty = 'medium';
 
     this.wordPools = {
-      easy: ['cat', 'dog', 'run', 'jump', 'play', 'code', 'type', 'fast', 'game', 'win', 'sun', 'moon', 'star', 'tree', 'book'],
-      medium: ['typing', 'computer', 'keyboard', 'practice', 'improve', 'challenge', 'adventure', 'experience', 'knowledge', 'development'],
+      easy: ['ねこ', 'いぬ', 'そら', 'うみ', 'やま', 'かわ', 'はな', 'ほし', 'つき', 'あめ', 'ゆき', 'かぜ', 'もり', 'まち', 'いえ'],
+      medium: ['たいぴんぐ', 'こんぴゅーた', 'きーぼーど', 'ぷろぐらむ', 'でべろっぱ', 'あるごりずむ', 'いんたーねっと', 'そふとうぇあ', 'でーたべーす', 'ねっとわーく'],
       hard: [
-        'The quick brown fox jumps over the lazy dog',
-        'Pack my box with five dozen liquor jugs',
-        'How vexingly quick daft zebras jump',
-        'Sphinx of black quartz judge my vow'
+        'すもももももももものうち',
+        'となりのきゃくはよくかきくうきゃくだ',
+        'あかまきがみあおまきがみきまきがみ',
+        'なまむぎなまごめなまたまご'
       ]
     };
 
@@ -113,7 +113,7 @@ class BrowserGame {
     this.elements.settingsPanel.style.pointerEvents = 'auto';
     this.elements.resultsPanel.classList.add('hidden');
 
-    this.elements.wordDisplay.innerHTML = '<p class="instruction">Press "Start" to begin</p>';
+    this.elements.wordDisplay.innerHTML = '<p class="instruction">「スタート」を押して開始</p>';
     this.elements.timer.textContent = '00:00';
     this.elements.wpm.textContent = '0';
     this.elements.accuracy.textContent = '0%';
