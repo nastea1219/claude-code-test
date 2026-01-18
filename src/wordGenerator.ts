@@ -8,24 +8,24 @@ export interface WordGeneratorConfig {
 }
 
 const EASY_WORDS = [
-  'cat', 'dog', 'run', 'jump', 'play', 'code', 'type', 'fast', 'game', 'win',
-  'sun', 'moon', 'star', 'tree', 'book', 'time', 'work', 'home', 'love', 'life'
+  'ねこ', 'いぬ', 'そら', 'うみ', 'やま', 'かわ', 'はな', 'ほし', 'つき', 'あめ',
+  'ゆき', 'かぜ', 'もり', 'まち', 'いえ', 'みず', 'ひと', 'くに', 'あさ', 'よる'
 ];
 
 const MEDIUM_WORDS = [
-  'typing', 'computer', 'keyboard', 'practice', 'improve', 'challenge',
-  'adventure', 'experience', 'knowledge', 'development', 'programming',
-  'software', 'function', 'variable', 'algorithm', 'interface'
+  'たいぴんぐ', 'こんぴゅーた', 'きーぼーど', 'ぷろぐらむ', 'でべろっぱ', 'あるごりずむ',
+  'いんたーねっと', 'そふとうぇあ', 'でーたべーす', 'ねっとわーく', 'ぷろぐらみんぐ',
+  'あぷりけーしょん', 'ふぁんくしょん', 'いんたーふぇーす', 'しすてむ', 'でざいん'
 ];
 
 const HARD_PHRASES = [
-  'The quick brown fox jumps over the lazy dog',
-  'Pack my box with five dozen liquor jugs',
-  'How vexingly quick daft zebras jump',
-  'Sphinx of black quartz judge my vow',
-  'Two driven jocks help fax my big quiz',
-  'The five boxing wizards jump quickly',
-  'Jackdaws love my big sphinx of quartz'
+  'すもももももももものうち',
+  'となりのきゃくはよくかきくうきゃくだ',
+  'あかまきがみあおまきがみきまきがみ',
+  'なまむぎなまごめなまたまご',
+  'ぼうずがびょうぶにじょうずにぼうずのえをかいた',
+  'かえるぴょこぴょこみぴょこぴょこ',
+  'にわにはにわにわとりがいる'
 ];
 
 export class WordGenerator {

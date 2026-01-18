@@ -188,21 +188,21 @@ describe('WordGenerator', () => {
   });
 
   describe('word pool contents', () => {
-    it('EASY_WORDS should contain short words', () => {
+    it('EASY_WORDS should contain short words (hiragana)', () => {
       EASY_WORDS.forEach(word => {
-        expect(word.length).toBeLessThanOrEqual(6);
+        expect(word.length).toBeLessThanOrEqual(4);
       });
     });
 
-    it('MEDIUM_WORDS should contain medium-length words', () => {
+    it('MEDIUM_WORDS should contain medium-length words (hiragana)', () => {
       MEDIUM_WORDS.forEach(word => {
-        expect(word.length).toBeGreaterThan(5);
+        expect(word.length).toBeGreaterThan(3);
       });
     });
 
-    it('HARD_PHRASES should contain spaces (be phrases)', () => {
+    it('HARD_PHRASES should contain long phrases (hiragana)', () => {
       HARD_PHRASES.forEach(phrase => {
-        expect(phrase).toContain(' ');
+        expect(phrase.length).toBeGreaterThan(10);
       });
     });
 
